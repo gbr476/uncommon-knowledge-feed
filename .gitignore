@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+gen_test.xml
+*.tmp
